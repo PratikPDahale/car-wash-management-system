@@ -1,6 +1,9 @@
+
 # WashCare CRM
 
 WashCare is a single-shop car wash CRM built from the project blueprint. The current milestone includes a React client, Spring Boot API, customer login with signed JWTs, owner/staff/customer authorization, customer and vehicle records, an owner-managed service catalog, and online/walk-in bookings with configurable shop scheduling.
+
+![Uploading diagram (2).png…]()
 
 ## Stack
 
